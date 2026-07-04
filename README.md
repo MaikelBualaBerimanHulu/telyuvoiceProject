@@ -1,122 +1,120 @@
-# 🎙️ Telyu Voice — Platform Aspirasi & Pengaduan Telkom University
+# Telyu Voice - Aspiration and Complaint Platform for Telkom University
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/laravel/art/master/logo-lockup/5%20SVG/2%20CMYK/1%20Full%20Color/laravel-logolockup-cmyk-red.svg" width="300" alt="Laravel Logo">
-</p>
+Telyu Voice is a web-based aspiration and complaint management platform developed specifically for the academic community of Telkom University. The platform allows students to submit feedback, suggestions, and official complaints in a structured manner, supporting both text inputs and direct web-based audio recordings.
 
-**Telyu Voice** adalah platform berbasis web yang dikembangkan khusus untuk civitas akademika **Telkom University**. Aplikasi ini memberikan wadah bagi mahasiswa untuk menyuarakan kritik, saran, pengaduan, atau aspirasi secara terstruktur—baik melalui teks maupun **rekaman suara langsung (audio recorder)** melalui browser. 
-
-Proyek ini dibangun menggunakan **Laravel 12** sebagai backend dan didesain secara modern menggunakan **Vite** serta **Tailwind CSS v4** dengan tema premium merah-emas khas Telkom University.
+The application is built on Laravel 12 as the core backend framework, utilizing Vite and Tailwind CSS v4 to deliver a modern, high-performance user interface styled after the Telkom University design guidelines.
 
 ---
 
-## 📸 Cuplikan Layar (Screenshots)
+## Screenshots
 
-Berikut adalah beberapa tampilan utama dari aplikasi Telyu Voice:
+Below are the primary user interfaces of the Telyu Voice application:
 
 <p align="center">
   <img src="screenshots/welcome.png" width="45%" alt="Landing Page" style="margin: 5px; border-radius: 8px; box-shadow: 0 4px 6px rgba(0,0,0,0.1);">
   <img src="screenshots/dashboard.png" width="45%" alt="Dashboard Feed" style="margin: 5px; border-radius: 8px; box-shadow: 0 4px 6px rgba(0,0,0,0.1);">
 </p>
 <p align="center">
-  <img src="screenshots/create.png" width="45%" alt="Buat Aspirasi & Rekam Suara" style="margin: 5px; border-radius: 8px; box-shadow: 0 4px 6px rgba(0,0,0,0.1);">
-  <img src="screenshots/detail.png" width="45%" alt="Detail Laporan & Komentar" style="margin: 5px; border-radius: 8px; box-shadow: 0 4px 6px rgba(0,0,0,0.1);">
+  <img src="screenshots/create.png" width="45%" alt="Submit Aspiration Form" style="margin: 5px; border-radius: 8px; box-shadow: 0 4px 6px rgba(0,0,0,0.1);">
+  <img src="screenshots/detail.png" width="45%" alt="Detailed Report & Comments" style="margin: 5px; border-radius: 8px; box-shadow: 0 4px 6px rgba(0,0,0,0.1);">
 </p>
 <p align="center">
-  <img src="screenshots/admin.png" width="60%" alt="Dasbor Admin & Staff" style="margin: 5px; border-radius: 8px; box-shadow: 0 4px 6px rgba(0,0,0,0.1);">
+  <img src="screenshots/admin.png" width="60%" alt="Admin and Staff Console" style="margin: 5px; border-radius: 8px; box-shadow: 0 4px 6px rgba(0,0,0,0.1);">
 </p>
 
 ---
 
-## ✨ Fitur Utama
+## Key Features
 
-- **🎙️ Perekam Suara Terintegrasi (Web Audio Recorder):** Kirim pengaduan lebih cepat dengan merekam suara langsung menggunakan MediaRecorder API bawaan browser modern.
-- **🔒 Mode Anonim (Anonymous Toggle):** Mahasiswa dapat memilih opsi anonim saat mengirim laporan untuk melindungi privasi mereka.
-- **👍 Sistem Dukungan Kolektif (Upvote):** Dukung laporan sesama mahasiswa agar aspirasi tersebut mendapatkan prioritas tindak lanjut lebih tinggi.
-- **💬 Kolom Diskusi & Tanggapan Resmi:** Fitur komentar antar pengguna serta label **"Tanggapan Resmi"** khusus untuk respon yang ditulis oleh staff kampus.
-- **📊 Panel Dasbor Administrator & Staff:** Dasbor khusus admin untuk memantau grafik statistik laporan masuk dan mengubah status laporan (*Pending*, *Diproses*, *Selesai*).
-- **🎨 UI Modern & Animasi Smooth:** Desain premium responsif dengan fon *Outfit* dan transisi masuk (*entrance transitions*) menggunakan CSS beziers.
-
----
-
-## 🛠️ Teknologi & Stack
-
-- **Backend:** Laravel 12.x & PHP ^8.2
-- **Frontend Build Tools:** Vite ^7.0 & Tailwind CSS v4.0
-- **Database:** SQLite (default) / MySQL
-- **Icon Pack:** Lucide Icons
-- **Web API:** MediaRecorder API (untuk rekam suara)
+- **Integrated Audio Recorder:** Allows users to record voice notes directly in the browser using the MediaRecorder API, serving as primary or supplemental evidence for complaints.
+- **Anonymous Submission:** Provides an option for students to mask their identities on the public feed (admin and staff retain visibility for accountability).
+- **Upvoting System:** Enables peer support for active complaints, allowing popular or urgent issues to surface to the top of the feed automatically.
+- **Official Staff Responses:** Allows authenticated staff to publish highlighted responses marked with a distinct badge to distinguish them from standard student comments.
+- **Staff & Admin Dashboard:** Provides administrative statistics and full workflow controls to track complaint lifecycles through pending, processing, and resolved states.
+- **Responsive Layout & Page Transitions:** Responsive user interface featuring transition animations utilizing customized CSS cubic-bezier functions.
 
 ---
 
-## 🚀 Panduan Instalasi Lokal
+## Technology Stack
 
-Ikuti langkah-langkah di bawah untuk menjalankan proyek ini di komputer Anda menggunakan **Laragon** (atau server lokal PHP lainnya):
+- **Backend Framework:** Laravel 12.x (requires PHP ^8.2)
+- **Frontend Stack:** Tailwind CSS v4.0, Axios ^1.11, Vite ^7.0
+- **Database Engine:** SQLite (default) / MySQL
+- **Icon Assets:** Lucide Icons (CDN)
+- **Web API:** MediaRecorder API (HTML5 Audio)
 
-### 1. Clone Repositori
-Silakan buka terminal Anda dan clone repositori ini:
+---
+
+## Local Installation Guide
+
+Follow these steps to deploy and test the project on a local environment using Laragon or any local PHP server:
+
+### 1. Clone the Repository
+Clone the repository to your local directory:
 ```bash
 git clone https://github.com/USERNAME/REPOS_NAME.git
 cd REPOS_NAME
 ```
 
-### 2. Salin File Environment (`.env`)
-Salin file konfigurasi lingkungan default:
+### 2. Configure Environment Variables
+Copy the default environment configuration:
 ```bash
 copy .env.example .env
 ```
 
-### 3. Instal Dependensi PHP
-Jalankan composer untuk menginstal semua package PHP:
+### 3. Install PHP Dependencies
+Run Composer to pull packages defined in composer.json:
 ```bash
 composer install
 ```
 
 ### 4. Generate Application Key
+Generate the encryption key for the session and cookie security:
 ```bash
 php artisan key:generate
 ```
 
-### 5. Instal Dependensi & Build Aset Frontend
-Instal dependensi NPM dan buat file kompilasi CSS/JS:
+### 5. Install Node Dependencies & Build Assets
+Download frontend modules and build compiled CSS and JavaScript assets:
 ```bash
 npm install
 npm run build
 ```
 
-### 6. Jalankan Migrasi Database & Seeder
-Buat database SQLite dan isi data awal simulasi secara otomatis:
+### 6. Run Database Migrations and Seeders
+Create the database tables and populate the database with mock records and simulation accounts:
 ```bash
 php artisan migrate --seed
 ```
 
-### 7. Buat Link Simbolik Storage
-Agar rekaman suara yang diunggah dapat diakses/diputar oleh sistem:
+### 7. Create Symbolic Storage Link
+Link the public storage directory to enable audio file serving:
 ```bash
 php artisan storage:link
 ```
 
-### 8. Jalankan Server Lokal
+### 8. Start Local Server
+Start Laravel's built-in server:
 ```bash
 php artisan serve
 ```
-Akses web melalui browser di alamat: **[http://127.0.0.1:8000](http://127.0.0.1:8000)**
+Access the application at: **[http://127.0.0.1:8000](http://127.0.0.1:8000)**
 
 ---
 
-## 👥 Akun Simulasi Pengujian
+## Simulated Test Accounts
 
-Untuk mempermudah pengujian fitur-fitur interaktif, gunakan akun-akun simulasi yang telah disediakan (password untuk semua akun adalah `password`):
+Use the following seeded accounts to log in and evaluate the system's role-based authorization (the password for all accounts is `password`):
 
-| Peran (Role) | Alamat Email | Hak Akses / Keterangan |
+| Role | Email Address | Description |
 |---|---|---|
-| **Mahasiswa 1** | `budi@student.telkomuniversity.ac.id` | Membuat pengaduan baru, mendukung (upvote), dan berkomentar biasa. |
-| **Mahasiswa 2** | `siti@student.telkomuniversity.ac.id` | Membuat pengaduan baru, mendukung (upvote), dan berkomentar biasa. |
-| **Staff Kampus** | `staff@telyuvoice.test` | Menulis komentar berlabel **"Tanggapan Resmi"**. |
-| **Administrator** | `admin@telyuvoice.test` | Akses **Admin Panel**, memantau statistik total laporan, mengubah status pengaduan. |
+| **Student 1** | `budi@student.telkomuniversity.ac.id` | Can create issues, submit upvotes, and comment. |
+| **Student 2** | `siti@student.telkomuniversity.ac.id` | Can create issues, submit upvotes, and comment. |
+| **Staff Member** | `staff@telyuvoice.test` | Can publish official responses with highlight styling. |
+| **Administrator** | `admin@telyuvoice.test` | Full access to the Admin Dashboard and complaint status management. |
 
 ---
 
-## 📜 Lisensi
+## License
 
-Proyek ini bersumber terbuka di bawah lisensi [MIT License](LICENSE).
+This software is open-sourced and licensed under the [MIT License](LICENSE).
