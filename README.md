@@ -1,59 +1,122 @@
-<p align="center"><a href="https://laravel.com" target="_blank"><img src="https://raw.githubusercontent.com/laravel/art/master/logo-lockup/5%20SVG/2%20CMYK/1%20Full%20Color/laravel-logolockup-cmyk-red.svg" width="400" alt="Laravel Logo"></a></p>
+# 🎙️ Telyu Voice — Platform Aspirasi & Pengaduan Telkom University
 
 <p align="center">
-<a href="https://github.com/laravel/framework/actions"><img src="https://github.com/laravel/framework/workflows/tests/badge.svg" alt="Build Status"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/dt/laravel/framework" alt="Total Downloads"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/v/laravel/framework" alt="Latest Stable Version"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/l/laravel/framework" alt="License"></a>
+  <img src="https://raw.githubusercontent.com/laravel/art/master/logo-lockup/5%20SVG/2%20CMYK/1%20Full%20Color/laravel-logolockup-cmyk-red.svg" width="300" alt="Laravel Logo">
 </p>
 
-## About Laravel
+**Telyu Voice** adalah platform berbasis web yang dikembangkan khusus untuk civitas akademika **Telkom University**. Aplikasi ini memberikan wadah bagi mahasiswa untuk menyuarakan kritik, saran, pengaduan, atau aspirasi secara terstruktur—baik melalui teks maupun **rekaman suara langsung (audio recorder)** melalui browser. 
 
-Laravel is a web application framework with expressive, elegant syntax. We believe development must be an enjoyable and creative experience to be truly fulfilling. Laravel takes the pain out of development by easing common tasks used in many web projects, such as:
+Proyek ini dibangun menggunakan **Laravel 12** sebagai backend dan didesain secara modern menggunakan **Vite** serta **Tailwind CSS v4** dengan tema premium merah-emas khas Telkom University.
 
-- [Simple, fast routing engine](https://laravel.com/docs/routing).
-- [Powerful dependency injection container](https://laravel.com/docs/container).
-- Multiple back-ends for [session](https://laravel.com/docs/session) and [cache](https://laravel.com/docs/cache) storage.
-- Expressive, intuitive [database ORM](https://laravel.com/docs/eloquent).
-- Database agnostic [schema migrations](https://laravel.com/docs/migrations).
-- [Robust background job processing](https://laravel.com/docs/queues).
-- [Real-time event broadcasting](https://laravel.com/docs/broadcasting).
+---
 
-Laravel is accessible, powerful, and provides tools required for large, robust applications.
+## 📸 Cuplikan Layar (Screenshots)
 
-## Learning Laravel
+Berikut adalah beberapa tampilan utama dari aplikasi Telyu Voice:
 
-Laravel has the most extensive and thorough [documentation](https://laravel.com/docs) and video tutorial library of all modern web application frameworks, making it a breeze to get started with the framework. You can also check out [Laravel Learn](https://laravel.com/learn), where you will be guided through building a modern Laravel application.
+<p align="center">
+  <img src="screenshots/welcome.png" width="45%" alt="Landing Page" style="margin: 5px; border-radius: 8px; box-shadow: 0 4px 6px rgba(0,0,0,0.1);">
+  <img src="screenshots/dashboard.png" width="45%" alt="Dashboard Feed" style="margin: 5px; border-radius: 8px; box-shadow: 0 4px 6px rgba(0,0,0,0.1);">
+</p>
+<p align="center">
+  <img src="screenshots/create.png" width="45%" alt="Buat Aspirasi & Rekam Suara" style="margin: 5px; border-radius: 8px; box-shadow: 0 4px 6px rgba(0,0,0,0.1);">
+  <img src="screenshots/detail.png" width="45%" alt="Detail Laporan & Komentar" style="margin: 5px; border-radius: 8px; box-shadow: 0 4px 6px rgba(0,0,0,0.1);">
+</p>
+<p align="center">
+  <img src="screenshots/admin.png" width="60%" alt="Dasbor Admin & Staff" style="margin: 5px; border-radius: 8px; box-shadow: 0 4px 6px rgba(0,0,0,0.1);">
+</p>
 
-If you don't feel like reading, [Laracasts](https://laracasts.com) can help. Laracasts contains thousands of video tutorials on a range of topics including Laravel, modern PHP, unit testing, and JavaScript. Boost your skills by digging into our comprehensive video library.
+---
 
-## Laravel Sponsors
+## ✨ Fitur Utama
 
-We would like to extend our thanks to the following sponsors for funding Laravel development. If you are interested in becoming a sponsor, please visit the [Laravel Partners program](https://partners.laravel.com).
+- **🎙️ Perekam Suara Terintegrasi (Web Audio Recorder):** Kirim pengaduan lebih cepat dengan merekam suara langsung menggunakan MediaRecorder API bawaan browser modern.
+- **🔒 Mode Anonim (Anonymous Toggle):** Mahasiswa dapat memilih opsi anonim saat mengirim laporan untuk melindungi privasi mereka.
+- **👍 Sistem Dukungan Kolektif (Upvote):** Dukung laporan sesama mahasiswa agar aspirasi tersebut mendapatkan prioritas tindak lanjut lebih tinggi.
+- **💬 Kolom Diskusi & Tanggapan Resmi:** Fitur komentar antar pengguna serta label **"Tanggapan Resmi"** khusus untuk respon yang ditulis oleh staff kampus.
+- **📊 Panel Dasbor Administrator & Staff:** Dasbor khusus admin untuk memantau grafik statistik laporan masuk dan mengubah status laporan (*Pending*, *Diproses*, *Selesai*).
+- **🎨 UI Modern & Animasi Smooth:** Desain premium responsif dengan fon *Outfit* dan transisi masuk (*entrance transitions*) menggunakan CSS beziers.
 
-### Premium Partners
+---
 
-- **[Vehikl](https://vehikl.com)**
-- **[Tighten Co.](https://tighten.co)**
-- **[Kirschbaum Development Group](https://kirschbaumdevelopment.com)**
-- **[64 Robots](https://64robots.com)**
-- **[Curotec](https://www.curotec.com/services/technologies/laravel)**
-- **[DevSquad](https://devsquad.com/hire-laravel-developers)**
-- **[Redberry](https://redberry.international/laravel-development)**
-- **[Active Logic](https://activelogic.com)**
+## 🛠️ Teknologi & Stack
 
-## Contributing
+- **Backend:** Laravel 12.x & PHP ^8.2
+- **Frontend Build Tools:** Vite ^7.0 & Tailwind CSS v4.0
+- **Database:** SQLite (default) / MySQL
+- **Icon Pack:** Lucide Icons
+- **Web API:** MediaRecorder API (untuk rekam suara)
 
-Thank you for considering contributing to the Laravel framework! The contribution guide can be found in the [Laravel documentation](https://laravel.com/docs/contributions).
+---
 
-## Code of Conduct
+## 🚀 Panduan Instalasi Lokal
 
-In order to ensure that the Laravel community is welcoming to all, please review and abide by the [Code of Conduct](https://laravel.com/docs/contributions#code-of-conduct).
+Ikuti langkah-langkah di bawah untuk menjalankan proyek ini di komputer Anda menggunakan **Laragon** (atau server lokal PHP lainnya):
 
-## Security Vulnerabilities
+### 1. Clone Repositori
+Silakan buka terminal Anda dan clone repositori ini:
+```bash
+git clone https://github.com/USERNAME/REPOS_NAME.git
+cd REPOS_NAME
+```
 
-If you discover a security vulnerability within Laravel, please send an e-mail to Taylor Otwell via [taylor@laravel.com](mailto:taylor@laravel.com). All security vulnerabilities will be promptly addressed.
+### 2. Salin File Environment (`.env`)
+Salin file konfigurasi lingkungan default:
+```bash
+copy .env.example .env
+```
 
-## License
+### 3. Instal Dependensi PHP
+Jalankan composer untuk menginstal semua package PHP:
+```bash
+composer install
+```
 
-The Laravel framework is open-sourced software licensed under the [MIT license](https://opensource.org/licenses/MIT).
+### 4. Generate Application Key
+```bash
+php artisan key:generate
+```
+
+### 5. Instal Dependensi & Build Aset Frontend
+Instal dependensi NPM dan buat file kompilasi CSS/JS:
+```bash
+npm install
+npm run build
+```
+
+### 6. Jalankan Migrasi Database & Seeder
+Buat database SQLite dan isi data awal simulasi secara otomatis:
+```bash
+php artisan migrate --seed
+```
+
+### 7. Buat Link Simbolik Storage
+Agar rekaman suara yang diunggah dapat diakses/diputar oleh sistem:
+```bash
+php artisan storage:link
+```
+
+### 8. Jalankan Server Lokal
+```bash
+php artisan serve
+```
+Akses web melalui browser di alamat: **[http://127.0.0.1:8000](http://127.0.0.1:8000)**
+
+---
+
+## 👥 Akun Simulasi Pengujian
+
+Untuk mempermudah pengujian fitur-fitur interaktif, gunakan akun-akun simulasi yang telah disediakan (password untuk semua akun adalah `password`):
+
+| Peran (Role) | Alamat Email | Hak Akses / Keterangan |
+|---|---|---|
+| **Mahasiswa 1** | `budi@student.telkomuniversity.ac.id` | Membuat pengaduan baru, mendukung (upvote), dan berkomentar biasa. |
+| **Mahasiswa 2** | `siti@student.telkomuniversity.ac.id` | Membuat pengaduan baru, mendukung (upvote), dan berkomentar biasa. |
+| **Staff Kampus** | `staff@telyuvoice.test` | Menulis komentar berlabel **"Tanggapan Resmi"**. |
+| **Administrator** | `admin@telyuvoice.test` | Akses **Admin Panel**, memantau statistik total laporan, mengubah status pengaduan. |
+
+---
+
+## 📜 Lisensi
+
+Proyek ini bersumber terbuka di bawah lisensi [MIT License](LICENSE).
